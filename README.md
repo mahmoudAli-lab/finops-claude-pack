@@ -10,6 +10,7 @@ A practical repo for cloud architects and FinOps practitioners to use Claude for
 | `course/` | Lesson outline to teach others |
 | `cases/` | Real case studies (template included, add yours here) |
 | `docs/` | Data safety and verification rules |
+| `mcp-server/` | Production-style MCP server that gives Claude live, read-only cost data, plus a design guide ([ARCHITECTURE.md](mcp-server/ARCHITECTURE.md)) |
 
 ## How to use
 1. Add the skills in Claude (Settings > Capabilities/Skills), or upload each skill folder as a zip.

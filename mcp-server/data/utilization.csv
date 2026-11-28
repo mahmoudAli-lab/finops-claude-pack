@@ -1,0 +1,5 @@
+ResourceId,ResourceType,SubAccountId,RegionId,AvgCpuPct,MaxCpuPct,MonthlyCost
+i-0a1b2c3d4e5f60001,m6i.4xlarge,111122223333,us-east-1,38.0,81.0,3600.0
+i-0a1b2c3d4e5f60002,c6i.4xlarge,111122223333,us-east-1,7.5,18.0,2850.0
+i-0a1b2c3d4e5f60003,m6i.2xlarge,444455556666,us-west-2,3.2,11.0,1200.0
+i-0a1b2c3d4e5f60004,r6i.2xlarge,777788889999,eu-west-1,9.1,64.0,1800.0
